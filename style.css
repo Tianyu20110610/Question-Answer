@@ -1,0 +1,112 @@
+*{
+    text-align: center;
+    background-color: beige;
+}
+.Title{
+    color: black;
+}
+.Q1{
+    color: brown;
+}
+.OPT1T{
+    margin-top: 25px;
+}
+.OPT1B{
+    margin-top: 25px;
+}
+#Q1LT{
+    margin-right: 65px;
+}
+#Q1LB{
+    margin-right: 65px;
+}
+#Q1RT{
+    margin-left: 65px;
+}
+#Q1RB{
+    margin-left: 65px;
+}
+
+
+.Q2{
+    color: brown;
+}
+.OPT2T{
+    margin-top: 25px;
+}
+.OPT2B{
+    margin-top: 25px;
+}
+#Q2LT{
+    margin-right: 65px;
+}
+#Q2LB{
+    margin-right: 65px;
+}
+#Q2RT{
+    margin-left: 65px;
+}
+#Q2RB{
+    margin-left: 65px;
+}
+
+
+.Q3{
+    color: brown;
+}
+.OPT3T{
+    margin-top: 25px;
+}
+.OPT3B{
+    margin-top: 25px;
+}
+#Q3LT{
+    margin-right: 65px;
+}
+#Q3LB{
+    margin-right: 65px;
+}
+#Q3RT{
+    margin-left: 65px;
+}
+#Q3RB{
+    margin-left: 65px;
+}
+
+
+
+.Q4{
+    color: brown;
+}
+.OPT4T{
+    margin-top: 25px;
+}
+.OPT4B{
+    margin-top: 25px;
+}
+#Q4LT{
+    margin-right: 65px;
+}
+#Q4LB{
+    margin-right: 65px;
+}
+#Q4RT{
+    margin-left: 65px;
+}
+#Q4RB{
+    margin-left: 65px;
+}
+
+
+.Q5{
+    color: brown;
+}
+.OPT5TF{
+    margin-top: 25px;
+}
+#Q5R{
+    margin-left: 65px;
+}
+#Q5L{
+    margin-right: 65px;
+}

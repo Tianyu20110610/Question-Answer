@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Question!</title>
+        <link href="style.css" rel="stylesheet">
+        <script src="script.js"></script>
+    </head>
+    <body>
+        <h1 class="Title">Quiz</h1>
+        <h2 class="Q1">Question 1: How many days are in December?</h2>
+        <div class="OPT1">
+            <div class="OPT1T">
+                <button id="Q1LT" onclick="Q1W()">30</button>
+                <button id="Q1RT" onclick="Q1W()">29</button>
+            </div>
+            <div class="OPT1B">
+                <button id="Q1LB" onclick="Q1C()">31</button>
+                <button id="Q1RB" onclick="Q1W()">32</button>
+            </div>
+            <p id="Q1Result"></p>
+        </div>
+
+       <h2 class="Q2">Question 2: Which Iphone cam out in 2025?</h2>
+        <div class="OPT2">
+            <div class="OPT2T">
+                <button id="Q2LT" onclick="Q2W()">Iphone 16</button>
+                <button id="Q2RT" onclick="Q2W()">Iphone 15</button>
+            </div>
+            <div class="OPT2B">
+                <button id="Q2LB" onclick="Q2W()">Iphone 20</button>
+                <button id="Q2RB" onclick="Q2C()">Iphone 17</button>
+            </div>
+            <p id="Q2Result"></p>
+        </div> 
+
+        <h2 class="Q3">Question 3: What language is spoken in Brazil?</h2>
+        <div class="OPT3">
+            <div class="OPT3T">
+                <button id="Q3LT" onclick="Q3C()">Portugese</button>
+                <button id="Q3RT" onclick="Q3W()">Spanish</button>
+            </div>
+            <div class="OPT3B">
+                <button id="Q3LB" onclick="Q3W()">Brazilian</button>
+                <button id="Q3RB" onclick="Q3W()">English</button>
+            </div>
+            <p id="Q3Result"></p>
+
+
+        <h2 class="Q4">Question 4: Which country has won the Uefa World-Cup?</h2>
+        <div class="OPT4">
+            <div class="OPT4T">
+                <button id="Q4LT" onclick="Q4W()">Netherlands</button>
+                <button id="Q4RT" onclick="Q4C()">Uruguay</button>
+            </div>
+            <div class="OPT4B">
+                <button id="Q4LB" onclick="Q4W()">Belgium</button>
+                <button id="Q4RB" onclick="Q4W()">Portugal</button>
+            </div>
+            <p id="Q4Result"></p>
+        </div> 
+
+        <h2 class="Q5">Question 5: True or False? An octopus has 5 hearts and green blood.</h2>
+        <div class="OPT5">
+            <div class="OPT5TF">
+                <button id="Q5L" onclick="Q5W()">True</button>
+                <button id="Q5R" onclick="Q5C()">False</button>
+            </div>
+            <p id="Q5Result"></p>
+        </div> 
+    </body>
+</html>
